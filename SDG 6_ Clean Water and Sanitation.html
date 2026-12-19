@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SDG 6: Clean Water and Sanitation</title>
+<meta name="claude:search" content="Educational website about UN Sustainable Development Goal 6, Clean Water and Sanitation. Shows key global statistics, the eight targets, India’s water and sanitation programmes, and an interactive daily water-use calculator. Blue and teal design, single page.">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f5fafc; --surface:#ffffff; --text:#12303d; --muted:#4f6b78;
+  --primary:#0a8fc2; --primary-dark:#075f82; --accent:#1fb5a3; --line:#d6e6ee;
+  --hero1:#0a8fc2; --hero2:#075f82;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b1a22; --surface:#122732; --text:#e6f3f8; --muted:#9bb8c6;
+    --primary:#4cc3ee; --primary-dark:#2a9cc9; --accent:#3fd2bf; --line:#23404e;
+    --hero1:#0b5f82; --hero2:#06364a;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0b1a22; --surface:#122732; --text:#e6f3f8; --muted:#9bb8c6;
+  --primary:#4cc3ee; --primary-dark:#2a9cc9; --accent:#3fd2bf; --line:#23404e;
+  --hero1:#0b5f82; --hero2:#06364a;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+a{color:var(--primary)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.logo{font-weight:800;color:var(--primary);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:16px;overflow-x:auto}
+.links a{color:var(--muted);text-decoration:none;font-size:.92rem;white-space:nowrap}
+.links a:hover{color:var(--primary)}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;text-align:center}
+.badge{display:inline-block;background:rgba(255,255,255,.18);border-radius:999px;padding:4px 14px;font-size:.85rem;margin-bottom:16px}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:0 0 14px}
+.hero p{max-width:620px;margin:0 auto 26px;font-size:1.1rem;opacity:.95}
+.btn{display:inline-block;background:#fff;color:#075f82;font-weight:700;padding:12px 24px;border-radius:10px;text-decoration:none}
+section{padding:56px 0}
+h2{font-size:1.7rem;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stat{font-size:2.2rem;font-weight:800;color:var(--primary);line-height:1.1}
+.card p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+.targets{display:grid;gap:12px}
+.t{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.num{flex:none;min-width:44px;height:44px;border-radius:10px;background:var(--primary);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+.t b{display:block}
+.t span{color:var(--muted);font-size:.95rem}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.calc label{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.calc input{width:70px;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:1rem}
+.total{margin-top:18px;font-size:1.3rem;font-weight:800;color:var(--primary)}
+.note{color:var(--muted);font-size:.9rem;margin-top:6px}
+.actions li{margin-bottom:8px}
+footer{padding:32px 0;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top">💧 SDG 6</a>
+  <div class="links"><a href="#facts">Facts</a><a href="#targets">Targets</a><a href="#india">India</a><a href="#calc">Calculator</a><a href="#act">Take action</a></div>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <span class="badge">UN Sustainable Development Goal 6</span>
+  <h1>Clean Water and Sanitation for All</h1>
+  <p>Ensure availability and sustainable management of water and sanitation for everyone, by 2030.</p>
+  <a class="btn" href="#facts">Explore the goal</a>
+</div></div>
+
+<section id="facts"><div class="wrap">
+  <h2>Why it matters</h2>
+  <p class="lead">Safe water, toilets and handwashing protect health, keep children in school and support livelihoods. Global estimates from UN and WHO/UNICEF monitoring (2022 data) show how far we still have to go.</p>
+  <div class="grid">
+    <div class="card"><div class="stat">2.2 billion</div><p>people still lack safely managed drinking water</p></div>
+    <div class="card"><div class="stat">3.5 billion</div><p>people lack safely managed sanitation</p></div>
+    <div class="card"><div class="stat">2 billion</div><p>people lack basic handwashing facilities at home</p></div>
+    <div class="card"><div class="stat">419 million</div><p>people still practise open defecation</p></div>
+  </div>
+  <p class="note">Figures are rounded and are updated by the UN regularly; check unwater.org or washdata.org for the latest numbers.</p>
+</div></section>
+
+<section id="targets" class="alt"><div class="wrap">
+  <h2>The eight targets</h2>
+  <p class="lead">SDG 6 has six outcome targets and two ways to make them happen.</p>
+  <div class="targets">
+    <div class="t"><div class="num">6.1</div><div><b>Safe drinking water</b><span>Universal and equitable access to safe and affordable drinking water.</span></div></div>
+    <div class="t"><div class="num">6.2</div><div><b>Sanitation and hygiene</b><span>Adequate sanitation and hygiene for all, ending open defecation, with attention to women, girls and vulnerable people.</span></div></div>
+    <div class="t"><div class="num">6.3</div><div><b>Water quality</b><span>Reduce pollution, halve untreated wastewater and increase recycling and safe reuse.</span></div></div>
+    <div class="t"><div class="num">6.4</div><div><b>Water-use efficiency</b><span>Use water more efficiently in every sector and ensure sustainable withdrawals to address scarcity.</span></div></div>
+    <div class="t"><div class="num">6.5</div><div><b>Integrated management</b><span>Manage water resources at all levels, including across borders.</span></div></div>
+    <div class="t"><div class="num">6.6</div><div><b>Ecosystems</b><span>Protect and restore water-related ecosystems such as mountains, forests, wetlands, rivers and lakes.</span></div></div>
+    <div class="t"><div class="num">6.a</div><div><b>International cooperation</b><span>Expand support and capacity building for developing countries.</span></div></div>
+    <div class="t"><div class="num">6.b</div><div><b>Community participation</b><span>Strengthen the role of local communities in improving water and sanitation management.</span></div></div>
+  </div>
+</div></section>
+
+<section id="india"><div class="wrap">
+  <h2>Water and sanitation in India</h2>
+  <p class="lead">India has launched large national programmes that line up with SDG 6.</p>
+  <div class="grid">
+    <div class="card"><b>Swachh Bharat Mission</b><p>Launched in 2014 to improve sanitation, build toilets and end open defecation.</p></div>
+    <div class="card"><b>Jal Jeevan Mission</b><p>Launched in 2019 to provide tap water connections to rural households.</p></div>
+    <div class="card"><b>Namami Gange</b><p>A programme to clean and rejuvenate the river Ganga and reduce pollution.</p></div>
+  </div>
+</div></section>
+
+<section id="calc" class="alt"><div class="wrap">
+  <h2>Your daily water use</h2>
+  <p class="lead">Enter how many times a day you do each activity. The litres per use are rough averages, so treat the total as an estimate.</p>
+  <div class="calc card" id="calc-box">
+    <label>Showers (about 50 L each)<input type="number" min="0" max="20" value="1" data-l="50"></label>
+    <label>Toilet flushes (about 6 L each)<input type="number" min="0" max="50" value="5" data-l="6"></label>
+    <label>Brushing teeth with tap running (about 6 L each)<input type="number" min="0" max="20" value="2" data-l="6"></label>
+    <label>Washing hands (about 2 L each)<input type="number" min="0" max="50" value="8" data-l="2"></label>
+    <label>Washing dishes (about 20 L each)<input type="number" min="0" max="20" value="1" data-l="20"></label>
+    <div class="total" id="total" aria-live="polite">Estimated total: 0 litres per day</div>
+    <p class="note" id="tip"></p>
+  </div>
+</div></section>
+
+<section id="act"><div class="wrap">
+  <h2>What you can do</h2>
+  <ul class="actions">
+    <li>Turn off taps while brushing, and fix leaks quickly.</li>
+    <li>Take shorter showers and reuse water where it is safe, for example for plants.</li>
+    <li>Never dump oil, chemicals or plastic into drains, rivers or lakes.</li>
+    <li>Harvest rainwater and support local water-body clean-ups.</li>
+    <li>Wash hands with soap, and share what you learn with family and friends.</li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">Built for learning about SDG 6. Learn more at <a href="https://sdgs.un.org/goals/goal6" target="_blank" rel="noopener">sdgs.un.org/goals/goal6</a>.</div></footer>
+
+<script>
+(function(){
+  var inputs = document.querySelectorAll('#calc-box input');
+  var totalEl = document.getElementById('total');
+  var tipEl = document.getElementById('tip');
+  function update(){
+    var t = 0;
+    inputs.forEach(function(i){ t += (parseFloat(i.value) || 0) * parseFloat(i.dataset.l); });
+    totalEl.textContent = 'Estimated total: ' + Math.round(t) + ' litres per day';
+    tipEl.textContent = t > 150
+      ? 'That is on the high side for these activities. Shorter showers and a closed tap while brushing can cut it noticeably.'
+      : 'Nice, this is a modest total. Small habits like fixing leaks keep it low.';
+  }
+  inputs.forEach(function(i){ i.addEventListener('input', update); });
+  update();
+})();
+</script>
+</body>
+</html>
